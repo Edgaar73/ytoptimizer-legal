@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Politica de privacidad - YT Optimizer</title>
+<style>
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #14171C;
+    color: #E7E9EC;
+    padding: 40px 24px;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+  }
+  h2 {
+    font-size: 1.05rem;
+    margin-top: 2rem;
+    color: #E7E9EC;
+  }
+  p, li {
+    line-height: 1.6;
+    color: #8A93A3;
+  }
+  .updated {
+    color: #5EEAD4;
+    font-size: 0.85rem;
+    font-family: 'IBM Plex Mono', monospace;
+  }
+  a { color: #5EEAD4; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Politica de privacidad de YT Optimizer</h1>
+    <p class="updated">Ultima actualizacion: 31 de agosto de 2026</p>
+
+    <p>
+      YT Optimizer es una herramienta de uso personal, creada y operada por
+      Edgar Fernández (whispersofhistory03@gmail.com), para analizar el rendimiento de sus propios
+      canales de YouTube. No es un servicio publico ni se ofrece a terceros.
+    </p>
+
+    <h2>Que datos se acceden</h2>
+    <p>Mediante tu autorizacion explicita por OAuth de Google, la aplicacion accede a:</p>
+    <ul>
+      <li>Metadatos de tus propios videos de YouTube: titulo, descripcion, etiquetas, miniatura y fecha de publicacion (YouTube Data API v3, solo lectura).</li>
+      <li>Metricas de rendimiento de tu propio canal: vistas, tiempo de visualizacion, duracion media de visualizacion, porcentaje medio visto, likes, comentarios, veces compartido, demografia (edad/genero) y pais de la audiencia (YouTube Analytics API, solo lectura).</li>
+    </ul>
+
+    <h2>Como se usan los datos</h2>
+    <p>
+      Los datos se usan unicamente para mostrar paneles y graficos dentro de la propia
+      aplicacion, con el fin de identificar que titulos, hashtags y formatos funcionan
+      mejor en el canal del usuario. No se usan con ningun otro proposito.
+    </p>
+
+    <h2>Donde se almacenan</h2>
+    <p>
+      Los datos se guardan localmente en una base de datos SQLite en el equipo donde se
+      ejecuta la aplicacion. No se envian a ningun servidor de terceros, ni se comparten,
+      venden o ceden a nadie.
+    </p>
+
+    <h2>Retencion y eliminacion</h2>
+    <p>
+      Los datos se conservan mientras el usuario mantenga la aplicacion instalada. Pueden
+      borrarse en cualquier momento eliminando el archivo de base de datos local, y el
+      acceso puede revocarse en cualquier momento desde
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">
+        myaccount.google.com/permissions
+      </a>.
+    </p>
+
+    <h2>Cumplimiento</h2>
+    <p>
+      El uso de los datos obtenidos a traves de las APIs de Google cumple con la
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">
+        Google API Services User Data Policy
+      </a>, incluidos sus requisitos de Uso Limitado.
+    </p>
+
+    <h2>Contacto</h2>
+    <p>Para cualquier duda sobre esta politica: whispersofhistory03@gmail.com</p>
+  </main>
+</body>
+</html>
